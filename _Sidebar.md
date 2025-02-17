@@ -10,3 +10,4 @@
 # Other
 - [Database](https://github.com/frun36/fit-fred/wiki/Database)
 - [WinCC message format](https://github.com/frun36/fit-fred/wiki/ReadWriteWinCC)
+- [LoopingFitIndefiniteMapi](https://github.com/frun36/fit-fred/wiki/LoopingFitIndefiniteMapi)
