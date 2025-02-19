@@ -6,6 +6,7 @@
 - [`RESET_SYSTEM`](https://github.com/frun36/fit-fred/wiki/RESET_SYSTEM)
 - [`RESET_ERRORS`](https://github.com/frun36/fit-fred/wiki/RESET_ERRORS)
 - [`RESET`](https://github.com/frun36/fit-fred/wiki/RESET)
+- [`HISTOGRAMS`](https://github.com/frun36/fit-fred/wiki/HISTOGRAMS)
 
 # Other
 - [Database](https://github.com/frun36/fit-fred/wiki/Database)
