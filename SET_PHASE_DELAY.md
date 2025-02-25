@@ -1,0 +1,3 @@
+# `SET_PHASE_DELAY`
+## Overview
+The `SET_PHASE_DELAY` service is responsible for setting the `DELAY_A` and `DELAY_C` parameters, since they require special handling (clearing the readiness changed flag after the change is completed - logic implemented in the `DelayChange` class, used also in the [`CONFIGURATIONS`](https://github.com/frun36/fit-fred/wiki/CONFIGURATIONS) service). The request and response format is identical to the one in the [`PARAMETERS`](https://github.com/frun36/fit-fred/wiki/PARAMETERS) service.
