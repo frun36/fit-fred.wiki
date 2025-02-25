@@ -1,5 +1,6 @@
 # Services
 - [`PARAMETERS`](https://github.com/frun36/fit-fred/wiki/PARAMETERS)
+- [`SET_PHASE_DELAY`](https://github.com/frun36/fit-fred/wiki/SET_PHASE_DELAY)
 - [`STATUS`](https://github.com/frun36/fit-fred/wiki/BOARD_STATUS)
 - [`CONFIGURATIONS`](https://github.com/frun36/fit-fred/wiki/CONFIGURATIONS)
 - [`COUNTER_RATES`](https://github.com/frun36/fit-fred/wiki/COUNTER_RATES)
