@@ -7,6 +7,7 @@ The PM histograms service inherits `LoopingFitIndefiniteMapi`, so it loops every
 
 ### Supported commands
 - `START`/`STOP` - starts/stops the service (the **readout** of values)
+- `READ` - perform a single read when the service is stopped
 - `RESET` - zeros out histograms
 - `SELECT,[LIST,OF,HISTOGRAMS]` - selects which histograms are to be read out
     - Arguments: comma separated list of histogram names to be read out
@@ -29,6 +30,7 @@ CH01TIME[,DATA]
 CH02ADC0[,DATA]
 ...
 CH12TIME[,DATA]
+READ_ELAPSED,[MS]ms
 PREV_ELAPSED,[MS]ms
 [Info about executed/failed requests]
 ```
@@ -36,12 +38,14 @@ Where:
 - `READOUT_ID` - ordinal number of the readout, to allow for missing packet detection
 - `DATA` - comma separated list of values from consecutive bins (ordered by bin number), present in a specific line only if readout of a histogram is enabled. The histogram name is always present in a line, even if no data is published.
 - The same format of data is repeated for all 12 channels
+- `READ_ELAPSED` - time the histogram readout itself took (in the current repeat, without the parsing)
 
 ## TCM
-The TCM service is very similar to the PM service but is simpler, since the TCM collects the histogram data at all times. It is stopped by default.
+The TCM service is very similar to the PM service but it is slightly simpler, since the TCM collects the histogram data at all times. The service is stopped by default.
 
 ### Supported commands
 - `START`/`STOP` - starts/stops the service (the **readout** of values)
+- `READ` - perform a single read when the service is stopped
 - `RESET` - zeros out histograms
 - `COUNTER,[0|1|...|15]` - allows to select which counter should be used for generation of the first histogram
     - Arguments: 0 - disabled, 1-15 - ID of the selected counter
@@ -53,9 +57,11 @@ The TCM service is very similar to the PM service but is simpler, since the TCM 
 OR_A[,DATA]
 OR_C[,DATA]
 PREV_ELAPSED,[MS]ms
+READ_ELAPSED,[MS]ms
 [Info about executed/failed requests]
 ```
 Where:
 - `READOUT_ID` - ordinal number of the readout, to allow for missing packet detection
 - `SELECTED_COUNTER` - ID of the selected counter, 0 if disabled
 - `DATA` - comma separated list of values from consecutive bins (ordered by bin number). No data is read out and published for the selectable counter if it is set to 0 (disabled), but the counter id always remains present in the line.
+- `READ_ELAPSED` - time the histogram readout itself took (in the current repeat, without the parsing)
