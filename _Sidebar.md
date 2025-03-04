@@ -12,6 +12,7 @@
 - [`HISTOGRAMS`](https://github.com/frun36/fit-fred/wiki/HISTOGRAMS)
 
 # Other
+- [CentOS-7 configuration](https://github.com/frun36/fit-fred/wiki/CentOS-7-configuration)
 - [Database](https://github.com/frun36/fit-fred/wiki/Database)
 - [WinCC message format](https://github.com/frun36/fit-fred/wiki/ReadWriteWinCC)
 - [LoopingFitIndefiniteMapi](https://github.com/frun36/fit-fred/wiki/LoopingFitIndefiniteMapi)
