@@ -8,10 +8,11 @@ Since the system is deprecated, special steps are required to configure it prope
 - devtoolset-7
 - cmake3
 - libaio
+- DIM ([package](https://dim.web.cern.ch/dim_v20r37.zip))
 
 ---
 ## Configuration via kickstart file
-You can find the Kickstart file [here](https://github.com/wpierozak/centos-7-ks-cfg/tree/main), which updates repository metadata and installs dependencies along with Git. In order to use it, add to installation options following part
+You can find the Kickstart file [here](https://github.com/wpierozak/centos-7-ks-cfg/tree/main), which updates repository metadata and installs dependencies (excluding DIM) along with Git. In order to use it, add to installation options following part
 ```
 inst.ks=https://raw.githubusercontent.com/wpierozak/centos-7-ks-cfg/refs/heads/main/ks.cfg
 ```
@@ -82,6 +83,4 @@ sed -i s/^mirrorlist=http/#mirrorlist=http/g /etc/yum.repos.d/CentOS-*.repo
 
 yum update -y
 yum install -y devtoolset-7 cmake3 libaio
-```
-
-This version is grammatically correct, clearer, and more structured for easy reading. Let me know if you need further refinements! 🚀
+``` 🚀
