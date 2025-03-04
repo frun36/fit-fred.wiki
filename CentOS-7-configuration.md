@@ -10,6 +10,13 @@ Since the system is deprecated, special steps are required to configure it prope
 - libaio
 
 ---
+## Configuration via kickstart file
+You can find the Kickstart file [here](https://github.com/wpierozak/centos-7-ks-cfg/tree/main), which updates repository metadata and installs dependencies along with Git. In order to use it, add to installation options following part
+```
+inst.ks=https://raw.githubusercontent.com/wpierozak/centos-7-ks-cfg/refs/heads/main/ks.cfg
+```
+
+---
 ## Updating Basic Repositories
 
 Below is the updated version of `CentOS-Base.repo`. You should update it immediately after system installation.
